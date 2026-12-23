@@ -109,7 +109,7 @@ part there and re-run it.
 | C6-C16, C19-C22 | 100 nF 16 V X7R | CL05B104KO5NNNC | C1525 | 0402 (C21/C22 between the keys) |
 | C17, C18 | 15 pF C0G | 0402CG150J500NT | C1548 | 0402 |
 | R1, R2 | 5.1 kΩ 1 %, USB-C CC pull-downs | 0402WGF5101TCE | C25905 | 0402, **basic** |
-| R3, R4 | 27 Ω 1 % | RC0402FR-0727RL | C138021 | 0402, as the reference |
+| R3, R4 | 27 Ω 1 % | 0402WGF270JTCE | C25100 | 0402, as the reference |
 | R5 | 33 Ω | 0402WGF330JTCE | C25105 | 0402, **basic** |
 | R6, R8 | 1 kΩ 1 % | 0402WGF1001TCE | C11702 | 0402 |
 | R7 | 10 kΩ, **DNP** | 0402WGF1002TCE | C25744 | 0402 |

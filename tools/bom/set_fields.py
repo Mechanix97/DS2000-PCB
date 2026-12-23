@@ -31,7 +31,7 @@ PARTS = {
     **{r: ("0402CG150J500NT", "FH", "C1548") for r in ("C17", "C18")},                             # 15p 50V C0G 0402, as the reference
     # resistors
     **{r: ("0402WGF5101TCE", "UNI-ROYAL", "C25905") for r in ("R1", "R2")},                        # 5.1k 1%, USB-C CC pull-downs
-    **{r: ("RC0402FR-0727RL", "Yageo", "C138021") for r in ("R3", "R4")},                          # 27R 1%, as the reference
+    **{r: ("0402WGF270JTCE", "UNI-ROYAL", "C25100") for r in ("R3", "R4")},                          # 27R 1%, as the reference
     "R5": ("0402WGF330JTCE", "UNI-ROYAL", "C25105"),                                              # 33R, basic (AVDD filter, tolerance irrelevant)
     **{r: ("0402WGF1001TCE", "UNI-ROYAL", "C11702") for r in ("R6", "R8")},                        # 1k 1%
     **{r: ("0402WGF1002TCE", "UNI-ROYAL", "C25744") for r in ("R7", "R9")},                        # 10k 1% (R7 is DNP)

@@ -10498,7 +10498,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0727RL"
+		(property "MPN" "0402WGF270JTCE"
 			(at 127 74.17 0)
 			(hide yes)
 			(show_name no)
@@ -10509,7 +10509,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 127 74.17 0)
 			(hide yes)
 			(show_name no)
@@ -10520,7 +10520,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138021"
+		(property "LCSC" "C25100"
 			(at 127 74.17 0)
 			(hide yes)
 			(show_name no)
@@ -15430,7 +15430,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0727RL"
+		(property "MPN" "0402WGF270JTCE"
 			(at 137.16 76.71 0)
 			(hide yes)
 			(show_name no)
@@ -15441,7 +15441,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 137.16 76.71 0)
 			(hide yes)
 			(show_name no)
@@ -15452,7 +15452,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138021"
+		(property "LCSC" "C25100"
 			(at 137.16 76.71 0)
 			(hide yes)
 			(show_name no)

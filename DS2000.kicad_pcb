@@ -2585,7 +2585,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0727RL"
+		(property "MPN" "0402WGF270JTCE"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2597,7 +2597,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2609,7 +2609,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138021"
+		(property "LCSC" "C25100"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7690,7 +7690,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0402FR-0727RL"
+		(property "MPN" "0402WGF270JTCE"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7702,7 +7702,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Yageo"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7714,7 +7714,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138021"
+		(property "LCSC" "C25100"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
